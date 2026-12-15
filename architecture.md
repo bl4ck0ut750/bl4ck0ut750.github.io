@@ -40,7 +40,7 @@ Direta, humana e sem promessas exageradas.
 - “Em formação para proteger sistemas, dados e ativos digitais.”
 
 ## Wordmark & Logo
-Marca textual `VH//SEC`, com a barra dupla sugerindo uma rota segura e a inicial do nome sem usar monograma decorativo.
+Marca textual `Black0ut`, com o zero como detalhe visual associado a uma identidade técnica e discreta, sem usar monograma decorativo.
 
 ## Signature Brand Color
 **Ciano sinal `#71E0D0`** — um verde-azulado frio, associado a atividade monitorada e precisão.

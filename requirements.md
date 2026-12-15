@@ -8,9 +8,9 @@ Criar um portfólio online profissional, responsivo e acessível para Victor Hug
 - Sobre Mim com o texto profissional fornecido.
 - Formação acadêmica em linha do tempo.
 - Certificações e qualificações em cards.
-- Experiência profissional com áreas e campos editáveis quando faltarem empresas, cargos, datas ou atividades.
+- Experiência profissional com empresas, cargos, períodos e atividades fornecidos pelo usuário; novos itens podem ser adicionados depois.
 - Competências sem afirmar conhecimentos avançados não comprovados.
-- Contato com LinkedIn, e-mail, telefone e ação para currículo; dados ausentes devem aparecer como campos a preencher, não como dados inventados.
+- Contato com LinkedIn, e-mail e telefone reais fornecidos pelo usuário; o currículo PDF permanece indicado como disponível mediante solicitação porque a versão anterior foi desconsiderada.
 
 ## Funcionalidade
 - Navegação fixa, responsiva e com rolagem suave.
