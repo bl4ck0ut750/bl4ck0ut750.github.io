@@ -1,0 +1,10 @@
+{
+  "name": "vhportfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Portfólio online de Victor Hugo com foco em TI e Cibersegurança",
+  "scripts": {
+    "dev": "python3 -m http.server 3000 --bind 0.0.0.0",
+    "build": "true"
+  }
+}
