@@ -46,3 +46,18 @@ body::before{background-image:radial-gradient(rgba(113,224,208,.12) .6px,transpa
 @keyframes gridDrift{from{background-position:0 0}to{background-position:52px 52px}}
 @media(max-width:800px){.signal-panel{transform:none}.signal-panel:hover{transform:translateY(-3px)}.experience-row{margin-left:-.4rem;padding-left:.4rem;padding-right:.4rem}.contact-item:hover{padding-left:.4rem;padding-right:.4rem}}
 @media(prefers-reduced-motion:reduce){.hero-grid,.signal-ring__arc,.signal-ring__core,.signal-bars span{animation:none}.signal-panel{transform:none}}
+
+/* Ajuste de ritmo para telas grandes */
+@media(min-width:801px){
+  .section-pad{padding-bottom:clamp(4.2rem,6.2vw,6.8rem);padding-top:clamp(4.2rem,6.2vw,6.8rem)}
+  .hero{min-height:680px;padding-top:110px}
+  .hero-meta{margin-top:4.2rem}
+  .section-label{margin-bottom:2.7rem}
+  .about-layout{gap:clamp(3rem,7vw,7.5rem)}
+  .proof-strip{margin-top:4.5rem}
+  .timeline{margin-bottom:4.5rem;margin-top:4rem}
+  .experience-heading{margin-bottom:3.2rem}
+  .competency-grid{margin-top:3.5rem}
+  .contact-section{padding-top:6.2rem}
+  .site-footer{margin-top:5rem}
+}
